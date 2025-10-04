@@ -1,0 +1,67 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: "Lato", sans-serif;
+  line-height: 1.8;
+  color: #666;
+}
+
+.parallax-image {
+  position: relative;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.pimg1 {
+  background-image: url("images/image1.png");
+  min-height: 100vh;
+}
+
+.pimg2 {
+  background-image: url("images/image2.png");
+  min-height: 70vh;
+}
+
+.pimg3 {
+  background-image: url("images/image3.png");
+  min-height: 70vh;
+}
+
+.section {
+  padding: 60px 80px;
+  text-align: justify;
+}
+
+.section-light {
+  background-color: #f4f4f4;
+  color: #282e34;
+}
+
+.section-dark {
+  background-color: #282e34;
+  color: #f4f4f4;
+}
+
+.ptext {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 100%;
+}
+
+.textBg {
+  background-color: rgba(40, 46, 52, 0.8);
+  color: #ffffff;
+  padding: 20px 30px;
+  font-size: 1.75rem;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  font-weight: 700;
+  border-radius: 5px;
+}
